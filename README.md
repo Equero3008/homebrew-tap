@@ -8,7 +8,7 @@ brew install equero3008/tap/zehn
 
 | Formula | What it is |
 |---|---|
-| [`zehn`](https://github.com/Equero3008/zehn) | 10-finger touch-typing trainer for the terminal (Apple German, German PC and US layouts) · [website](https://www.enrico-kleffmann.com/zehn/) |
+| [`zehn`](https://github.com/Equero3008/zehn) | 10-finger touch-typing trainer for the terminal (Apple German ISO/ANSI, German PC and US layouts) · [website](https://www.enrico-kleffmann.com/zehn/) |
 
 ## Releasing a new version of zehn
 

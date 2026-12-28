@@ -1,8 +1,8 @@
 class Zehn < Formula
   desc "10-finger touch-typing trainer for the terminal"
   homepage "https://github.com/Equero3008/zehn"
-  url "https://github.com/Equero3008/zehn/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "90caeeea6f2a99c2832477adc2db53b15d50dbdf98022ac4567a92b9debfdaab"
+  url "https://github.com/Equero3008/zehn/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "3c03e0962c4d363e437a869ef00f2f37fa1f3c555866e15b9d7d387b01704f48"
   license "MIT"
   head "https://github.com/Equero3008/zehn.git", branch: "main"
 
